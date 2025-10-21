@@ -1,0 +1,5 @@
+{
+  "name": "Social Media Content Genie",
+  "description": "An AI-powered social media content generator. Input a raw idea or URL, select a tone, and get tailored posts for LinkedIn, Twitter/X, and Instagram, complete with unique, platform-optimized images.",
+  "requestFramePermissions": []
+}
